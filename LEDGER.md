@@ -15,6 +15,8 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 7 | 2026-11-11 | Kamal Khatwani | Work (99%) on #8: Messages show up free; Claude runs only when you click | 1,485 | provisional | https://github.com/kamal0808/anytoany/pull/4 |
 | 8 | 2026-11-12 | Kamal Khatwani | Idea (1%) for #10: Claude checks messages only when you ask or click | 8 | provisional | https://github.com/kamal0808/anytoany/pull/5 |
 | 9 | 2026-11-12 | Kamal Khatwani | Work (99%) on #10: Claude checks messages only when you ask or click | 792 | provisional | https://github.com/kamal0808/anytoany/pull/5 |
+| 10 | 2026-12-07 | Kamal Khatwani | Idea (1%) for #11: Switch the anytoany relay off: it burns requests and nobody uses it | 4 | provisional | https://github.com/kamal0808/anytoany/pull/6 |
+| 11 | 2026-12-07 | Kamal Khatwani | Work (99%) on #11: Switch the anytoany relay off: it burns requests and nobody uses it | 346 | provisional | https://github.com/kamal0808/anytoany/pull/6 |
 
 ## Row 1 breakdown (rebuild cost, rate card v2, 2026-10-11)
 
